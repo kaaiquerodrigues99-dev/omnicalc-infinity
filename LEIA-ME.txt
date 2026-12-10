@@ -1,0 +1,3 @@
+OmniCalc Infinity 4.0 — Enterprise Intelligence
+Prévia HTML: abra index.html no navegador.
+PWA: hospede todos os arquivos na raiz de um site estático HTTPS. O cache guarda somente os recursos do aplicativo, não resultados ou formulários. Indicadores econômicos precisam de internet. Importação: CSV. Exportação: CSV e XLSX (resultados formatados como texto). Nenhum recurso pago ou servidor de dados necessário.
